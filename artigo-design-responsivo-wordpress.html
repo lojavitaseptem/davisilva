@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Responsivo WordPress: Guia Completo | Davi Silva</title>
+    <meta name="description" content="Aprenda a criar sites WordPress que funcionam perfeitamente em todos os dispositivos. Mobile-first e técnicas avançadas de design responsivo.">
+    <meta name="keywords" content="design responsivo WordPress, mobile WordPress, responsive design, WordPress mobile">
+    <meta name="author" content="Davi Silva">
+    <meta name="robots" content="index, follow">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="canonical" href="https://davisilva.dev/artigo-design-responsivo-wordpress.html">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body class="no-js">
+    <!-- Custom cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Scroll to top button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/5512996500827?text=Olá! Gostaria de solicitar um orçamento para meu site WordPress." target="_blank" class="whatsapp-float" id="whatsappFloat">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-text">Fale comigo</span>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">Davi Silva</a>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="portfolio.html">Portfólio</a>
+                <a href="blog.html" class="active">Blog</a>
+                <a href="contato.html">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Article Header -->
+    <section class="article-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / <a href="blog.html">Blog</a> / <span>Design Responsivo</span>
+            </div>
+            
+            <div class="article-meta">
+                <span class="article-date"><i class="fas fa-calendar"></i> 1 de Janeiro de 2025</span>
+                <span class="article-category"><i class="fas fa-tag"></i> Design</span>
+                <span class="article-reading-time"><i class="fas fa-clock"></i> 10 min de leitura</span>
+            </div>
+            
+            <h1 class="article-title">Design Responsivo WordPress: Guia Completo</h1>
+            
+            <div class="article-excerpt">
+                <p>Aprenda a criar sites WordPress que funcionam perfeitamente em todos os dispositivos. Mobile-first e técnicas avançadas de design responsivo para 2025.</p>
+            </div>
+            
+            <div class="article-featured-image">
+                <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Design Responsivo WordPress" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Article Content -->
+    <section class="article-content">
+        <div class="container">
+            <div class="article-wrapper">
+                <div class="article-main">
+                    <div class="article-body">
+                        <p>O design responsivo não é mais uma opção, é uma necessidade. Com mais de 60% do tráfego web vindo de dispositivos móveis, seu site WordPress deve funcionar perfeitamente em todos os tamanhos de tela.</p>
+
+                        <h2>1. O que é Design Responsivo?</h2>
+                        <p>Design responsivo é uma abordagem que permite que um site se adapte automaticamente a diferentes tamanhos de tela e dispositivos, proporcionando uma experiência otimizada para cada usuário.</p>
+
+                        <h2>2. Abordagem Mobile-First</h2>
+                        <p>Comece projetando para dispositivos móveis e depois expanda para telas maiores:</p>
+                        
+                        <ul>
+                            <li>Conteúdo essencial primeiro</li>
+                            <li>Navegação simplificada</li>
+                            <li>Botões e links maiores</li>
+                            <li>Carregamento rápido</li>
+                        </ul>
+
+                        <h2>3. Breakpoints Essenciais</h2>
+                        <p>Defina pontos de quebra para diferentes dispositivos:</p>
+
+                        <ul>
+                            <li><strong>Mobile:</strong> 320px - 768px</li>
+                            <li><strong>Tablet:</strong> 768px - 1024px</li>
+                            <li><strong>Desktop:</strong> 1024px+</li>
+                        </ul>
+
+                        <h2>4. Temas WordPress Responsivos</h2>
+                        <p>Escolha temas que já sejam responsivos:</p>
+
+                        <h3>Temas Recomendados</h3>
+                        <ul>
+                            <li><strong>Astra</strong> - Leve e responsivo</li>
+                            <li><strong>GeneratePress</strong> - Performance otimizada</li>
+                            <li><strong>OceanWP</strong> - Muitas opções</li>
+                            <li><strong>Neve</strong> - Foco em velocidade</li>
+                        </ul>
+
+                        <h2>5. CSS Media Queries</h2>
+                        <p>Use media queries para aplicar estilos específicos:</p>
+
+                        <pre><code>@media (max-width: 768px) {
+  .container {
+    padding: 10px;
+  }
+  
+  .menu {
+    display: none;
+  }
+}</code></pre>
+
+                        <h2>6. Imagens Responsivas</h2>
+                        <p>Otimize imagens para diferentes dispositivos:</p>
+
+                        <ul>
+                            <li>Use srcset para múltiplas resoluções</li>
+                            <li>Implemente lazy loading</li>
+                            <li>Comprima imagens adequadamente</li>
+                            <li>Use formatos modernos (WebP)</li>
+                        </ul>
+
+                        <h2>7. Tipografia Responsiva</h2>
+                        <p>Escalas de texto que funcionam em todos os dispositivos:</p>
+
+                        <ul>
+                            <li>Use unidades relativas (rem, em)</li>
+                            <li>Defina tamanhos mínimos e máximos</li>
+                            <li>Teste legibilidade em telas pequenas</li>
+                        </ul>
+
+                        <h2>8. Navegação Mobile</h2>
+                        <p>Menu hambúrguer e navegação otimizada:</p>
+
+                        <ul>
+                            <li>Menu colapsável</li>
+                            <li>Ícones claros</li>
+                            <li>Fácil acesso com o dedo</li>
+                            <li>Posicionamento estratégico</li>
+                        </ul>
+
+                        <h2>9. Formulários Responsivos</h2>
+                        <p>Formulários que funcionam bem em mobile:</p>
+
+                        <ul>
+                            <li>Campos maiores</li>
+                            <li>Teclado apropriado</li>
+                            <li>Validação em tempo real</li>
+                            <li>Mensagens de erro claras</li>
+                        </ul>
+
+                        <h2>10. Testes e Validação</h2>
+                        <p>Teste seu site em diferentes dispositivos:</p>
+
+                        <h3>Ferramentas de Teste</h3>
+                        <ul>
+                            <li>Google Mobile-Friendly Test</li>
+                            <li>Chrome DevTools</li>
+                            <li>BrowserStack</li>
+                            <li>Dispositivos reais</li>
+                        </ul>
+
+                        <h2>11. Performance Mobile</h2>
+                        <p>Otimize para velocidade em dispositivos móveis:</p>
+
+                        <ul>
+                            <li>Minimize requisições HTTP</li>
+                            <li>Use cache agressivo</li>
+                            <li>Comprima recursos</li>
+                            <li>Priorize conteúdo crítico</li>
+                        </ul>
+
+                        <h2>12. SEO Mobile</h2>
+                        <p>Otimize para busca mobile:</p>
+
+                        <ul>
+                            <li>Mobile-first indexing</li>
+                            <li>Page speed mobile</li>
+                            <li>Structured data</li>
+                            <li>Local SEO</li>
+                        </ul>
+
+                        <h2>Conclusão</h2>
+                        <p>O design responsivo é essencial para o sucesso de qualquer site WordPress. Com a abordagem mobile-first e as técnicas adequadas, você pode criar experiências excepcionais em todos os dispositivos.</p>
+
+                        <p>Lembre-se: um site responsivo não é apenas sobre aparência, mas sobre funcionalidade e experiência do usuário em qualquer dispositivo.</p>
+
+                        <div class="article-cta">
+                            <h3>Precisa de um Site WordPress Responsivo?</h3>
+                            <p>Posso ajudar você a criar um site WordPress totalmente responsivo e otimizado para todos os dispositivos. Entre em contato e vamos conversar sobre seu projeto.</p>
+                            <a href="contato.html" class="btn-main">Solicitar Orçamento</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="article-sidebar">
+                    <div class="sidebar-widget">
+                        <h3>Sobre o Autor</h3>
+                        <div class="author-info">
+                            <img src="davi.png" alt="Davi Silva - Desenvolvedor WordPress" loading="lazy">
+                            <div class="author-details">
+                                <h4>Davi Silva</h4>
+                                <p>Especialista em design responsivo WordPress. Já criou mais de 50 sites totalmente responsivos e otimizados.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer Brand -->
+                <div class="footer-brand">
+                    <h3>Davi Silva</h3>
+                    <p>Desenvolvedor WordPress especializado em sites que convertem visitantes em clientes.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/dv_sds" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Footer Links -->
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navegação</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="servicos.html">Serviços</a></li>
+                            <li><a href="portfolio.html">Portfólio</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                            <li><a href="contato.html">Contato</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Serviços</h4>
+                        <ul>
+                            <li><a href="servicos.html#site-institucional">Sites Institucionais</a></li>
+                            <li><a href="servicos.html#loja-virtual">Lojas Virtuais</a></li>
+                            <li><a href="servicos.html#blog">Blogs WordPress</a></li>
+                            <li><a href="servicos.html#manutencao">Manutenção & SEO</a></li>
+                            <li><a href="servicos.html#consultoria">Consultoria</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Recursos</h4>
+                        <ul>
+                            <li><a href="blog.html">Blog WordPress</a></li>
+                            <li><a href="blog.html#tutoriais">Tutoriais</a></li>
+                            <li><a href="blog.html#dicas">Dicas SEO</a></li>
+                            <li><a href="blog.html#performance">Performance</a></li>
+                            <li><a href="blog.html#seguranca">Segurança</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Contato</h4>
+                        <ul>
+                            <li>
+                                <i class="fas fa-phone"></i>
+                                <a href="tel:+5512996500827">+55 12 99650-0827</a>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <a href="mailto:contato@davisilva.dev">contato@davisilva.dev</a>
+                            </li>
+                            <li>
+                                <i class="fab fa-whatsapp"></i>
+                                <a href="https://wa.me/5512996500827" target="_blank">WhatsApp</a>
+                            </li>
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>São Paulo, SP - Brasil</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <div class="footer-copyright">
+                        <p>&copy; 2025 Davi Silva. Todos os direitos reservados.</p>
+                    </div>
+                    <div class="footer-legal">
+                        <a href="termos-de-uso.html">Termos de Uso</a>
+                        <a href="politica-privacidade.html">Política de Privacidade</a>
+                        <a href="cookies.html">Política de Cookies</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.body.classList.remove("no-js");
+        document.body.classList.add("js");
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

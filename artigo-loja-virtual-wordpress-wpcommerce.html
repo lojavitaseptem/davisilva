@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como Criar uma Loja Virtual WordPress com WooCommerce | Davi Silva</title>
+    <meta name="description" content="Passo a passo completo para criar uma loja virtual profissional com WordPress e WooCommerce. Configuração, pagamentos e otimização.">
+    <meta name="keywords" content="loja virtual WordPress, WooCommerce, e-commerce WordPress, loja online">
+    <meta name="author" content="Davi Silva">
+    <meta name="robots" content="index, follow">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="canonical" href="https://davisilva.dev/artigo-loja-virtual-wordpress-wpcommerce.html">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body class="no-js">
+    <!-- Custom cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Scroll to top button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/5512996500827?text=Olá! Gostaria de solicitar um orçamento para meu site WordPress." target="_blank" class="whatsapp-float" id="whatsappFloat">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-text">Fale comigo</span>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">Davi Silva</a>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="portfolio.html">Portfólio</a>
+                <a href="blog.html" class="active">Blog</a>
+                <a href="contato.html">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Article Header -->
+    <section class="article-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / <a href="blog.html">Blog</a> / <span>Loja Virtual WordPress</span>
+            </div>
+            
+            <div class="article-meta">
+                <span class="article-date"><i class="fas fa-calendar"></i> 10 de Janeiro de 2025</span>
+                <span class="article-category"><i class="fas fa-tag"></i> E-commerce</span>
+                <span class="article-reading-time"><i class="fas fa-clock"></i> 15 min de leitura</span>
+            </div>
+            
+            <h1 class="article-title">Como Criar uma Loja Virtual WordPress com WooCommerce</h1>
+            
+            <div class="article-excerpt">
+                <p>Passo a passo completo para criar uma loja virtual profissional com WordPress e WooCommerce. Configuração, pagamentos, produtos e otimização para vendas.</p>
+            </div>
+            
+            <div class="article-featured-image">
+                <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Loja Virtual WordPress WooCommerce" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Article Content -->
+    <section class="article-content">
+        <div class="container">
+            <div class="article-wrapper">
+                <div class="article-main">
+                    <div class="article-body">
+                        <p>O WooCommerce é a solução mais popular para criar lojas virtuais no WordPress. Neste guia completo, vou te mostrar como criar uma loja virtual profissional do zero.</p>
+
+                        <h2>1. Preparação e Instalação</h2>
+                        <p>Antes de começar, certifique-se de ter:</p>
+                        
+                        <ul>
+                            <li>WordPress instalado e atualizado</li>
+                            <li>Hospedagem com suporte a PHP 7.4+</li>
+                            <li>Certificado SSL ativo</li>
+                            <li>Backup do site</li>
+                        </ul>
+
+                        <h3>Instalando o WooCommerce</h3>
+                        <p>1. Vá para Plugins > Adicionar Novo</p>
+                        <p>2. Procure por "WooCommerce"</p>
+                        <p>3. Instale e ative o plugin</p>
+                        <p>4. Execute o assistente de configuração</p>
+
+                        <h2>2. Configuração Inicial</h2>
+                        <p>O assistente do WooCommerce vai te guiar através das configurações básicas:</p>
+
+                        <h3>Informações da Loja</h3>
+                        <ul>
+                            <li>Nome da loja</li>
+                            <li>Descrição</li>
+                            <li>Endereço</li>
+                            <li>Moeda</li>
+                            <li>Tipo de produtos</li>
+                        </ul>
+
+                        <h3>Configurações de Pagamento</h3>
+                        <p>Configure os métodos de pagamento:</p>
+                        <ul>
+                            <li>Cartão de crédito (Stripe, PayPal)</li>
+                            <li>PIX</li>
+                            <li>Boleto bancário</li>
+                            <li>Transferência bancária</li>
+                        </ul>
+
+                        <h2>3. Configurando Produtos</h2>
+                        <p>Para adicionar produtos:</p>
+
+                        <h3>Tipos de Produtos</h3>
+                        <ul>
+                            <li><strong>Produto Simples</strong> - Produto físico ou digital</li>
+                            <li><strong>Produto Agrupado</strong> - Conjunto de produtos</li>
+                            <li><strong>Produto Externo/Afiliado</strong> - Link para outro site</li>
+                            <li><strong>Produto Variável</strong> - Com variações (tamanho, cor)</li>
+                        </ul>
+
+                        <h3>Informações Essenciais do Produto</h3>
+                        <ul>
+                            <li>Título e descrição</li>
+                            <li>Preço e preço promocional</li>
+                            <li>Imagens (múltiplas)</li>
+                            <li>Categoria e tags</li>
+                            <li>Estoque e SKU</li>
+                        </ul>
+
+                        <h2>4. Configurações de Frete</h2>
+                        <p>Configure as opções de entrega:</p>
+
+                        <ul>
+                            <li>Frete grátis para pedidos acima de X</li>
+                            <li>Frete fixo por região</li>
+                            <li>Integração com Correios</li>
+                            <li>Retirada no local</li>
+                        </ul>
+
+                        <h2>5. Temas e Design</h2>
+                        <p>Escolha um tema compatível com WooCommerce:</p>
+
+                        <h3>Temas Recomendados</h3>
+                        <ul>
+                            <li>Astra (gratuito)</li>
+                            <li>Storefront (oficial WooCommerce)</li>
+                            <li>Flatsome (premium)</li>
+                            <li>Woodmart (premium)</li>
+                        </ul>
+
+                        <h2>6. Plugins Essenciais</h2>
+                        <p>Estes plugins vão melhorar sua loja:</p>
+
+                        <ul>
+                            <li><strong>WooCommerce Extra Checkout Fields</strong> - Campos adicionais</li>
+                            <li><strong>WooCommerce PDF Invoices</strong> - Notas fiscais</li>
+                            <li><strong>WooCommerce Subscriptions</strong> - Assinaturas</li>
+                            <li><strong>WooCommerce Bookings</strong> - Agendamentos</li>
+                        </ul>
+
+                        <h2>7. Otimização para Conversão</h2>
+                        <p>Para aumentar suas vendas:</p>
+
+                        <h3>Página de Produto</h3>
+                        <ul>
+                            <li>Imagens de alta qualidade</li>
+                            <li>Descrições detalhadas</li>
+                            <li>Reviews e avaliações</li>
+                            <li>Produtos relacionados</li>
+                        </ul>
+
+                        <h3>Checkout Otimizado</h3>
+                        <ul>
+                            <li>Processo em uma página</li>
+                            <li>Campos mínimos necessários</li>
+                            <li>Indicadores de segurança</li>
+                            <li>Múltiplas opções de pagamento</li>
+                        </ul>
+
+                        <h2>8. SEO para E-commerce</h2>
+                        <p>Otimize sua loja para o Google:</p>
+
+                        <ul>
+                            <li>URLs amigáveis para produtos</li>
+                            <li>Meta descriptions únicas</li>
+                            <li>Dados estruturados (Schema)</li>
+                            <li>Breadcrumbs</li>
+                            <li>Sitemap XML</li>
+                        </ul>
+
+                        <h2>9. Analytics e Relatórios</h2>
+                        <p>Monitore o desempenho da sua loja:</p>
+
+                        <ul>
+                            <li>Google Analytics com Enhanced Ecommerce</li>
+                            <li>Facebook Pixel</li>
+                            <li>Relatórios do WooCommerce</li>
+                            <li>Heatmaps (Hotjar, Crazy Egg)</li>
+                        </ul>
+
+                        <h2>10. Segurança e Backup</h2>
+                        <p>Proteja sua loja virtual:</p>
+
+                        <ul>
+                            <li>Backup automático diário</li>
+                            <li>Plugin de segurança (Wordfence)</li>
+                            <li>SSL em todas as páginas</li>
+                            <li>Atualizações regulares</li>
+                        </ul>
+
+                        <h2>Conclusão</h2>
+                        <p>Criar uma loja virtual com WooCommerce é um processo que requer planejamento e atenção aos detalhes. Comece com as configurações básicas e vá evoluindo gradualmente.</p>
+
+                        <p>Lembre-se: o sucesso de uma loja virtual não depende apenas da tecnologia, mas também da qualidade dos produtos, atendimento ao cliente e estratégias de marketing.</p>
+
+                        <div class="article-cta">
+                            <h3>Precisa de Ajuda para Criar sua Loja Virtual?</h3>
+                            <p>Posso ajudar você a criar uma loja virtual WordPress profissional e otimizada para vendas. Entre em contato e vamos conversar sobre seu projeto.</p>
+                            <a href="contato.html" class="btn-main">Solicitar Orçamento</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="article-sidebar">
+                    <div class="sidebar-widget">
+                        <h3>Sobre o Autor</h3>
+                        <div class="author-info">
+                            <img src="davi.png" alt="Davi Silva - Desenvolvedor WordPress" loading="lazy">
+                            <div class="author-details">
+                                <h4>Davi Silva</h4>
+                                <p>Especialista em WordPress e WooCommerce. Já criou mais de 20 lojas virtuais que faturam mais de R$ 100k/mês.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer Brand -->
+                <div class="footer-brand">
+                    <h3>Davi Silva</h3>
+                    <p>Desenvolvedor WordPress especializado em sites que convertem visitantes em clientes.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/dv_sds" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Footer Links -->
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navegação</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="servicos.html">Serviços</a></li>
+                            <li><a href="portfolio.html">Portfólio</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                            <li><a href="contato.html">Contato</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Serviços</h4>
+                        <ul>
+                            <li><a href="servicos.html#site-institucional">Sites Institucionais</a></li>
+                            <li><a href="servicos.html#loja-virtual">Lojas Virtuais</a></li>
+                            <li><a href="servicos.html#blog">Blogs WordPress</a></li>
+                            <li><a href="servicos.html#manutencao">Manutenção & SEO</a></li>
+                            <li><a href="servicos.html#consultoria">Consultoria</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Recursos</h4>
+                        <ul>
+                            <li><a href="blog.html">Blog WordPress</a></li>
+                            <li><a href="blog.html#tutoriais">Tutoriais</a></li>
+                            <li><a href="blog.html#dicas">Dicas SEO</a></li>
+                            <li><a href="blog.html#performance">Performance</a></li>
+                            <li><a href="blog.html#seguranca">Segurança</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Contato</h4>
+                        <ul>
+                            <li>
+                                <i class="fas fa-phone"></i>
+                                <a href="tel:+5512996500827">+55 12 99650-0827</a>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <a href="mailto:contato@davisilva.dev">contato@davisilva.dev</a>
+                            </li>
+                            <li>
+                                <i class="fab fa-whatsapp"></i>
+                                <a href="https://wa.me/5512996500827" target="_blank">WhatsApp</a>
+                            </li>
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>São Paulo, SP - Brasil</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <div class="footer-copyright">
+                        <p>&copy; 2025 Davi Silva. Todos os direitos reservados.</p>
+                    </div>
+                    <div class="footer-legal">
+                        <a href="termos-de-uso.html">Termos de Uso</a>
+                        <a href="politica-privacidade.html">Política de Privacidade</a>
+                        <a href="cookies.html">Política de Cookies</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.body.classList.remove("no-js");
+        document.body.classList.add("js");
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

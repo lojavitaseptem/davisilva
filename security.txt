@@ -1,0 +1,20 @@
+Contact: mailto:security@davisiiva.com
+Encryption: https://davisiiva.com/pgp-key.txt
+Preferred-Languages: pt-BR, en
+Canonical: https://davisiiva.com/security.txt
+Policy: https://davisiiva.com/security-policy.html
+
+# Our security address
+Contact: mailto:security@davisiiva.com
+
+# Our PGP key
+Encryption: https://davisiiva.com/pgp-key.txt
+
+# Our security policy
+Policy: https://davisiiva.com/security-policy.html
+
+# Preferred languages
+Preferred-Languages: pt-BR, en
+
+# Canonical URL for this file
+Canonical: https://davisiiva.com/security.txt

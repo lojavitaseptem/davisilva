@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Analytics no WordPress: Configuração Completa | Davi Silva</title>
+    <meta name="description" content="Configure o Google Analytics corretamente no WordPress. Eventos personalizados, e-commerce tracking e relatórios avançados para otimizar seu site.">
+    <meta name="keywords" content="Google Analytics WordPress, analytics WordPress, tracking WordPress, relatórios WordPress">
+    <meta name="author" content="Davi Silva">
+    <meta name="robots" content="index, follow">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="canonical" href="https://davisilva.dev/artigo-google-analytics-wordpress.html">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body class="no-js">
+    <!-- Custom cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Scroll to top button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/5512996500827?text=Olá! Gostaria de solicitar um orçamento para meu site WordPress." target="_blank" class="whatsapp-float" id="whatsappFloat">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-text">Fale comigo</span>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">Davi Silva</a>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="portfolio.html">Portfólio</a>
+                <a href="blog.html" class="active">Blog</a>
+                <a href="contato.html">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Article Header -->
+    <section class="article-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / <a href="blog.html">Blog</a> / <span>Google Analytics WordPress</span>
+            </div>
+            
+            <div class="article-meta">
+                <span class="article-date"><i class="fas fa-calendar"></i> 25 de Dezembro de 2024</span>
+                <span class="article-category"><i class="fas fa-tag"></i> Analytics</span>
+                <span class="article-reading-time"><i class="fas fa-clock"></i> 10 min de leitura</span>
+            </div>
+            
+            <h1 class="article-title">Google Analytics no WordPress: Configuração Completa</h1>
+            
+            <div class="article-excerpt">
+                <p>Configure o Google Analytics corretamente no WordPress. Eventos personalizados, e-commerce tracking e relatórios avançados para otimizar seu site e aumentar conversões.</p>
+            </div>
+            
+            <div class="article-featured-image">
+                <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Google Analytics WordPress" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Article Content -->
+    <section class="article-content">
+        <div class="container">
+            <div class="article-wrapper">
+                <div class="article-main">
+                    <div class="article-body">
+                        <p>O Google Analytics é essencial para entender o comportamento dos seus visitantes e otimizar seu site WordPress. Neste guia completo, vou te mostrar como configurar e usar o Analytics de forma profissional.</p>
+
+                        <h2>1. Por que Google Analytics é Importante?</h2>
+                        <p>Benefícios do Google Analytics:</p>
+                        
+                        <ul>
+                            <li>Entender comportamento dos visitantes</li>
+                            <li>Identificar páginas mais populares</li>
+                            <li>Medir conversões e objetivos</li>
+                            <li>Otimizar experiência do usuário</li>
+                            <li>Tomar decisões baseadas em dados</li>
+                        </ul>
+
+                        <h2>2. Criando uma Conta Google Analytics</h2>
+                        <p>Passo a passo para criar conta:</p>
+
+                        <ol>
+                            <li>Acesse analytics.google.com</li>
+                            <li>Clique em "Começar a medir"</li>
+                            <li>Crie uma conta</li>
+                            <li>Configure uma propriedade</li>
+                            <li>Obtenha o ID de rastreamento</li>
+                        </ol>
+
+                        <h2>3. Plugins para Google Analytics</h2>
+                        <p>Plugins recomendados para WordPress:</p>
+
+                        <h3>MonsterInsights</h3>
+                        <ul>
+                            <li>Configuração fácil</li>
+                            <li>Relatórios no dashboard</li>
+                            <li>Tracking de e-commerce</li>
+                            <li>Eventos personalizados</li>
+                        </ul>
+
+                        <h3>Outros Plugins</h3>
+                        <ul>
+                            <li><strong>Google Analytics for WordPress</strong> - Gratuito</li>
+                            <li><strong>GA Google Analytics</strong> - Leve e simples</li>
+                            <li><strong>ExactMetrics</strong> - Alternativa ao MonsterInsights</li>
+                        </ul>
+
+                        <h2>4. Configuração Manual (Código)</h2>
+                        <p>Para quem prefere controle total:</p>
+
+                        <h3>Google Analytics 4 (GA4)</h3>
+                        <pre><code>&lt;script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"&gt;&lt;/script&gt;
+&lt;script&gt;
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'GA_MEASUREMENT_ID');
+&lt;/script&gt;</code></pre>
+
+                        <h2>5. Configurações Essenciais</h2>
+                        
+                        <h3>Objetivos e Conversões</h3>
+                        <ul>
+                            <li>Formulários de contato</li>
+                            <li>Downloads de arquivos</li>
+                            <li>Páginas de agradecimento</li>
+                            <li>Compras (e-commerce)</li>
+                        </ul>
+
+                        <h3>Filtros</h3>
+                        <ul>
+                            <li>Excluir tráfego próprio</li>
+                            <li>Filtrar spam</li>
+                            <li>Segmentar por localização</li>
+                        </ul>
+
+                        <h2>6. Enhanced E-commerce</h2>
+                        <p>Para lojas virtuais WordPress:</p>
+
+                        <h3>Configuração WooCommerce</h3>
+                        <ul>
+                            <li>Ative Enhanced E-commerce</li>
+                            <li>Configure tracking de produtos</li>
+                            <li>Monitore funil de compra</li>
+                            <li>Analise performance de produtos</li>
+                        </ul>
+
+                        <h2>7. Eventos Personalizados</h2>
+                        <p>Track ações específicas do usuário:</p>
+
+                        <h3>Eventos Comuns</h3>
+                        <ul>
+                            <li>Cliques em botões</li>
+                            <li>Scroll depth</li>
+                            <li>Tempo na página</li>
+                            <li>Downloads</li>
+                            <li>Vídeos</li>
+                        </ul>
+
+                        <h2>8. Relatórios Importantes</h2>
+                        <p>Relatórios que você deve acompanhar:</p>
+
+                        <h3>Audience</h3>
+                        <ul>
+                            <li>Demographics</li>
+                            <li>Interests</li>
+                            <li>Technology</li>
+                            <li>Mobile</li>
+                        </ul>
+
+                        <h3>Acquisition</h3>
+                        <ul>
+                            <li>Traffic sources</li>
+                            <li>Campaigns</li>
+                            <li>Social media</li>
+                            <li>Search console</li>
+                        </ul>
+
+                        <h3>Behavior</h3>
+                        <ul>
+                            <li>Site content</li>
+                            <li>Site speed</li>
+                            <li>Site search</li>
+                            <li>Events</li>
+                        </ul>
+
+                        <h2>9. Google Search Console</h2>
+                        <p>Integre com Search Console:</p>
+
+                        <ul>
+                            <li>Conecte as contas</li>
+                            <li>Veja dados de busca</li>
+                            <li>Monitore palavras-chave</li>
+                            <li>Identifique oportunidades</li>
+                        </ul>
+
+                        <h2>10. Privacy e GDPR</h2>
+                        <p>Conformidade com privacidade:</p>
+
+                        <ul>
+                            <li>Cookie consent</li>
+                            <li>Anonymize IP</li>
+                            <li>Privacy policy</li>
+                            <li>Opt-out options</li>
+                        </ul>
+
+                        <h2>11. Relatórios Personalizados</h2>
+                        <p>Crie dashboards customizados:</p>
+
+                        <ul>
+                            <li>KPIs importantes</li>
+                            <li>Segmentação de audiência</li>
+                            <li>Análise de conversão</li>
+                            <li>Performance de conteúdo</li>
+                        </ul>
+
+                        <h2>12. Otimização Contínua</h2>
+                        <p>Use dados para melhorar:</p>
+
+                        <ul>
+                            <li>Teste A/B baseado em dados</li>
+                            <li>Otimize páginas com baixo engajamento</li>
+                            <li>Melhore funil de conversão</li>
+                            <li>Personalize experiência</li>
+                        </ul>
+
+                        <h2>Conclusão</h2>
+                        <p>O Google Analytics é uma ferramenta poderosa para otimizar seu WordPress. Com a configuração adequada e análise regular dos dados, você pode tomar decisões informadas e melhorar continuamente seu site.</p>
+
+                        <p>Lembre-se: dados sem ação não servem para nada. Use as informações do Analytics para implementar melhorias reais no seu site.</p>
+
+                        <div class="article-cta">
+                            <h3>Precisa de Ajuda com Google Analytics?</h3>
+                            <p>Posso ajudar você a configurar e otimizar o Google Analytics no seu WordPress. Entre em contato e vamos conversar sobre seu projeto.</p>
+                            <a href="contato.html" class="btn-main">Solicitar Orçamento</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="article-sidebar">
+                    <div class="sidebar-widget">
+                        <h3>Sobre o Autor</h3>
+                        <div class="author-info">
+                            <img src="davi.png" alt="Davi Silva - Desenvolvedor WordPress" loading="lazy">
+                            <div class="author-details">
+                                <h4>Davi Silva</h4>
+                                <p>Especialista em analytics e otimização WordPress. Já configurou Google Analytics para mais de 50 sites.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer Brand -->
+                <div class="footer-brand">
+                    <h3>Davi Silva</h3>
+                    <p>Desenvolvedor WordPress especializado em sites que convertem visitantes em clientes.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/dv_sds" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Footer Links -->
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navegação</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="servicos.html">Serviços</a></li>
+                            <li><a href="portfolio.html">Portfólio</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                            <li><a href="contato.html">Contato</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Serviços</h4>
+                        <ul>
+                            <li><a href="servicos.html#site-institucional">Sites Institucionais</a></li>
+                            <li><a href="servicos.html#loja-virtual">Lojas Virtuais</a></li>
+                            <li><a href="servicos.html#blog">Blogs WordPress</a></li>
+                            <li><a href="servicos.html#manutencao">Manutenção & SEO</a></li>
+                            <li><a href="servicos.html#consultoria">Consultoria</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Recursos</h4>
+                        <ul>
+                            <li><a href="blog.html">Blog WordPress</a></li>
+                            <li><a href="blog.html#tutoriais">Tutoriais</a></li>
+                            <li><a href="blog.html#dicas">Dicas SEO</a></li>
+                            <li><a href="blog.html#performance">Performance</a></li>
+                            <li><a href="blog.html#seguranca">Segurança</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Contato</h4>
+                        <ul>
+                            <li>
+                                <i class="fas fa-phone"></i>
+                                <a href="tel:+5512996500827">+55 12 99650-0827</a>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <a href="mailto:contato@davisilva.dev">contato@davisilva.dev</a>
+                            </li>
+                            <li>
+                                <i class="fab fa-whatsapp"></i>
+                                <a href="https://wa.me/5512996500827" target="_blank">WhatsApp</a>
+                            </li>
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>São Paulo, SP - Brasil</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <div class="footer-copyright">
+                        <p>&copy; 2025 Davi Silva. Todos os direitos reservados.</p>
+                    </div>
+                    <div class="footer-legal">
+                        <a href="termos-de-uso.html">Termos de Uso</a>
+                        <a href="politica-privacidade.html">Política de Privacidade</a>
+                        <a href="cookies.html">Política de Cookies</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.body.classList.remove("no-js");
+        document.body.classList.add("js");
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

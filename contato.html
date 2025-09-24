@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Davi Silva</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body class="no-js">
+    <!-- Custom cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Scroll to top button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">Davi Silva</a>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="portfolio.html">Portfólio</a>
+                <a href="blog.html">Blog</a>
+                <a href="contato.html" class="active">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1 class="main-title">Davi Silva</h1>
+            <h2 class="sub-title">Desenvolvedor & Designer Criativo</h2>
+            <p class="hero-description">Entre em contato para discutir seu próximo projeto</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-page">
+        <div class="container">
+            <div class="page-header">
+                <h1 class="section-title">Entre em Contato</h1>
+                <p class="page-subtitle">Vamos conversar sobre seu próximo projeto</p>
+            </div>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info glassmorphism">
+                    <h3>Informações de Contato</h3>
+                    <p>Estou disponível para projetos freelance e oportunidades de colaboração. Entre em contato para discutir suas ideias.</p>
+                    
+                    <div class="contact-details">
+                      <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                          <h4>E-mail</h4>
+                          <p>davi@davisiiva.com</p>
+                        </div>
+                      </div>
+                      
+                      <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                          <h4>Telefone</h4>
+                          <p>+55 12 99650-0827</p>
+                        </div>
+                      </div>
+                      
+                      <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                          <h4>Localização</h4>
+                          <p>São Paulo, Brasil</p>
+                        </div>
+                      </div>
+                      
+                      <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                          <h4>Horário de Trabalho</h4>
+                          <p>Segunda a Sexta: 9h às 18h</p>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div class="social-links contact-social">
+                        <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-behance"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-dribbble"></i></a>
+                        <a href="https://www.instagram.com/dv_sds" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form glassmorphism">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nome Completo</label>
+                            <input type="text" id="name" name="name" required placeholder="Digite seu nome">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" required placeholder="seu.email@exemplo.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefone (Opcional)</label>
+                            <input type="tel" id="phone" name="phone" placeholder="(11) 99999-9999">
+                        </div>
+                        <div class="form-group">
+                            <label for="projectType">Tipo de Projeto</label>
+                            <select id="projectType" name="projectType" required>
+                                <option value="">Selecione uma opção</option>
+                                <option value="web">Website</option>
+                                <option value="app">Aplicativo Mobile</option>
+                                <option value="design">Design UI/UX</option>
+                                <option value="branding">Identidade Visual</option>
+                                <option value="ecommerce">E-commerce</option>
+                                <option value="other">Outro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="budget">Orçamento Estimado</label>
+                            <select id="budget" name="budget">
+                                <option value="">Prefiro não informar</option>
+                                <option value="1000">Até R$ 1.000</option>
+                                <option value="5000">R$ 1.000 - R$ 5.000</option>
+                                <option value="10000">R$ 5.000 - R$ 10.000</option>
+                                <option value="15000">R$ 10.000 - R$ 15.000</option>
+                                <option value="20000">Acima de R$ 15.000</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="description">Descrição do Projeto</label>
+                            <textarea id="description" name="description" rows="5" required placeholder="Descreva seu projeto em detalhes..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label class="checkbox-container">
+                                <input type="checkbox" required>
+                                <span class="checkmark"></span>
+                                Concordo com a política de privacidade
+                            </label>
+                        </div>
+                        <button type="submit" class="btn-submit">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="contact-cta">
+                <a href="index.html" class="btn-secondary">Voltar ao Início</a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Remove no-js class and add js class when JS is loaded
+        document.body.classList.remove("no-js");
+        document.body.classList.add("js");
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

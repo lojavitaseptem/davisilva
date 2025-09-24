@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Dicas para Otimizar a Performance do seu WordPress | Davi Silva</title>
+    <meta name="description" content="Acelere seu site WordPress com essas técnicas comprovadas. Cache, CDN, otimização de imagens e muito mais para melhorar a velocidade.">
+    <meta name="keywords" content="performance WordPress, velocidade WordPress, otimização WordPress, cache WordPress">
+    <meta name="author" content="Davi Silva">
+    <meta name="robots" content="index, follow">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="canonical" href="https://davisilva.dev/artigo-otimizar-performance-wordpress.html">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body class="no-js">
+    <!-- Custom cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Scroll to top button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/5512996500827?text=Olá! Gostaria de solicitar um orçamento para meu site WordPress." target="_blank" class="whatsapp-float" id="whatsappFloat">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-text">Fale comigo</span>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">Davi Silva</a>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="portfolio.html">Portfólio</a>
+                <a href="blog.html" class="active">Blog</a>
+                <a href="contato.html">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Article Header -->
+    <section class="article-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / <a href="blog.html">Blog</a> / <span>Performance WordPress</span>
+            </div>
+            
+            <div class="article-meta">
+                <span class="article-date"><i class="fas fa-calendar"></i> 8 de Janeiro de 2025</span>
+                <span class="article-category"><i class="fas fa-tag"></i> Performance</span>
+                <span class="article-reading-time"><i class="fas fa-clock"></i> 10 min de leitura</span>
+            </div>
+            
+            <h1 class="article-title">10 Dicas para Otimizar a Performance do seu WordPress</h1>
+            
+            <div class="article-excerpt">
+                <p>Acelere seu site WordPress com essas técnicas comprovadas. Cache, CDN, otimização de imagens e muito mais para melhorar a velocidade e experiência do usuário.</p>
+            </div>
+            
+            <div class="article-featured-image">
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Performance WordPress" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Article Content -->
+    <section class="article-content">
+        <div class="container">
+            <div class="article-wrapper">
+                <div class="article-main">
+                    <div class="article-body">
+                        <p>A velocidade do seu site WordPress é crucial para o sucesso. Sites lentos perdem visitantes, rankeiam pior no Google e convertem menos. Neste guia, vou te mostrar 10 técnicas comprovadas para acelerar seu WordPress.</p>
+
+                        <h2>1. Use um Plugin de Cache</h2>
+                        <p>O cache é a otimização mais importante que você pode fazer:</p>
+                        
+                        <h3>Plugins Recomendados</h3>
+                        <ul>
+                            <li><strong>WP Rocket</strong> - Premium, mais fácil de usar</li>
+                            <li><strong>W3 Total Cache</strong> - Gratuito, mais complexo</li>
+                            <li><strong>WP Super Cache</strong> - Gratuito, simples</li>
+                            <li><strong>LiteSpeed Cache</strong> - Para servidores LiteSpeed</li>
+                        </ul>
+
+                        <h3>Configurações Essenciais</h3>
+                        <ul>
+                            <li>Ative cache de página</li>
+                            <li>Configure cache de objeto</li>
+                            <li>Habilite minificação de CSS/JS</li>
+                            <li>Configure cache de banco de dados</li>
+                        </ul>
+
+                        <h2>2. Otimize suas Imagens</h2>
+                        <p>Imagens não otimizadas são uma das principais causas de sites lentos:</p>
+
+                        <h3>Formato de Imagem</h3>
+                        <ul>
+                            <li>Use WebP quando possível (90% menor que JPEG)</li>
+                            <li>JPEG para fotos</li>
+                            <li>PNG para imagens com transparência</li>
+                            <li>SVG para ícones e logos</li>
+                        </ul>
+
+                        <h3>Plugins de Otimização</h3>
+                        <ul>
+                            <li><strong>Smush</strong> - Compressão automática</li>
+                            <li><strong>ShortPixel</strong> - Conversão para WebP</li>
+                            <li><strong>EWWW Image Optimizer</strong> - Gratuito</li>
+                        </ul>
+
+                        <h2>3. Implemente um CDN</h2>
+                        <p>Um CDN (Content Delivery Network) distribui seu conteúdo por servidores ao redor do mundo:</p>
+
+                        <h3>CDNs Recomendados</h3>
+                        <ul>
+                            <li><strong>Cloudflare</strong> - Gratuito, fácil configuração</li>
+                            <li><strong>KeyCDN</strong> - Premium, alta performance</li>
+                            <li><strong>MaxCDN</strong> - Premium, confiável</li>
+                        </ul>
+
+                        <h2>4. Escolha uma Hospedagem Rápida</h2>
+                        <p>Sua hospedagem é fundamental para a performance:</p>
+
+                        <h3>Características de uma Boa Hospedagem</h3>
+                        <ul>
+                            <li>SSD storage</li>
+                            <li>PHP 8.0+</li>
+                            <li>HTTP/2</li>
+                            <li>Servidor próximo ao seu público</li>
+                        </ul>
+
+                        <h3>Hospedagens Recomendadas</h3>
+                        <ul>
+                            <li><strong>SiteGround</strong> - Excelente para WordPress</li>
+                            <li><strong>Kinsta</strong> - Premium, alta performance</li>
+                            <li><strong>WP Engine</strong> - Especializada em WordPress</li>
+                        </ul>
+
+                        <h2>5. Otimize seu Banco de Dados</h2>
+                        <p>Um banco de dados otimizado melhora significativamente a performance:</p>
+
+                        <h3>Limpeza Regular</h3>
+                        <ul>
+                            <li>Remova posts e páginas desnecessárias</li>
+                            <li>Delete comentários spam</li>
+                            <li>Limpe revisões antigas</li>
+                            <li>Otimize tabelas do banco</li>
+                        </ul>
+
+                        <h3>Plugins de Limpeza</h3>
+                        <ul>
+                            <li><strong>WP-Optimize</strong> - Limpeza e otimização</li>
+                            <li><strong>Advanced Database Cleaner</strong> - Limpeza avançada</li>
+                        </ul>
+
+                        <h2>6. Minimize Plugins</h2>
+                        <p>Cada plugin adiciona código e pode impactar a performance:</p>
+
+                        <h3>Boas Práticas</h3>
+                        <ul>
+                            <li>Use apenas plugins necessários</li>
+                            <li>Remova plugins inativos</li>
+                            <li>Prefira plugins leves</li>
+                            <li>Teste a performance antes/depois</li>
+                        </ul>
+
+                        <h2>7. Otimize CSS e JavaScript</h2>
+                        <p>Minimizar e combinar arquivos CSS/JS reduz requisições:</p>
+
+                        <h3>Técnicas</h3>
+                        <ul>
+                            <li>Minificação de código</li>
+                            <li>Combinação de arquivos</li>
+                            <li>Carregamento assíncrono</li>
+                            <li>Defer de JavaScript não crítico</li>
+                        </ul>
+
+                        <h2>8. Use Lazy Loading</h2>
+                        <p>Carregue imagens apenas quando necessário:</p>
+
+                        <h3>Implementação</h3>
+                        <ul>
+                            <li>Lazy loading nativo do WordPress</li>
+                            <li>Plugin Lazy Load</li>
+                            <li>Lazy loading para vídeos</li>
+                        </ul>
+
+                        <h2>9. Configure Gzip</h2>
+                        <p>A compressão Gzip reduz o tamanho dos arquivos:</p>
+
+                        <h3>Como Ativar</h3>
+                        <ul>
+                            <li>Via .htaccess</li>
+                            <li>Plugin de cache</li>
+                            <li>Configuração do servidor</li>
+                        </ul>
+
+                        <h2>10. Monitore a Performance</h2>
+                        <p>Meça e monitore constantemente:</p>
+
+                        <h3>Ferramentas</h3>
+                        <ul>
+                            <li><strong>Google PageSpeed Insights</strong></li>
+                            <li><strong>GTmetrix</strong></li>
+                            <li><strong>Pingdom</strong></li>
+                            <li><strong>WebPageTest</strong></li>
+                        </ul>
+
+                        <h3>Métricas Importantes</h3>
+                        <ul>
+                            <li>LCP (Largest Contentful Paint)</li>
+                            <li>FID (First Input Delay)</li>
+                            <li>CLS (Cumulative Layout Shift)</li>
+                        </ul>
+
+                        <h2>Conclusão</h2>
+                        <p>Otimizar a performance do WordPress é um processo contínuo. Comece com as otimizações mais impactantes (cache, imagens, CDN) e vá evoluindo gradualmente.</p>
+
+                        <p>Lembre-se: cada milissegundo conta. Sites rápidos não apenas rankeiam melhor no Google, mas também oferecem uma experiência muito melhor para seus visitantes.</p>
+
+                        <div class="article-cta">
+                            <h3>Precisa de Ajuda para Otimizar seu WordPress?</h3>
+                            <p>Posso ajudar você a acelerar seu site WordPress e melhorar a experiência dos seus usuários. Entre em contato e vamos conversar sobre seu projeto.</p>
+                            <a href="contato.html" class="btn-main">Solicitar Orçamento</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="article-sidebar">
+                    <div class="sidebar-widget">
+                        <h3>Sobre o Autor</h3>
+                        <div class="author-info">
+                            <img src="davi.png" alt="Davi Silva - Desenvolvedor WordPress" loading="lazy">
+                            <div class="author-details">
+                                <h4>Davi Silva</h4>
+                                <p>Especialista em performance WordPress. Já otimizou mais de 100 sites, melhorando a velocidade em até 80%.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer Brand -->
+                <div class="footer-brand">
+                    <h3>Davi Silva</h3>
+                    <p>Desenvolvedor WordPress especializado em sites que convertem visitantes em clientes.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/dv_sds" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Footer Links -->
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navegação</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="servicos.html">Serviços</a></li>
+                            <li><a href="portfolio.html">Portfólio</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                            <li><a href="contato.html">Contato</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Serviços</h4>
+                        <ul>
+                            <li><a href="servicos.html#site-institucional">Sites Institucionais</a></li>
+                            <li><a href="servicos.html#loja-virtual">Lojas Virtuais</a></li>
+                            <li><a href="servicos.html#blog">Blogs WordPress</a></li>
+                            <li><a href="servicos.html#manutencao">Manutenção & SEO</a></li>
+                            <li><a href="servicos.html#consultoria">Consultoria</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Recursos</h4>
+                        <ul>
+                            <li><a href="blog.html">Blog WordPress</a></li>
+                            <li><a href="blog.html#tutoriais">Tutoriais</a></li>
+                            <li><a href="blog.html#dicas">Dicas SEO</a></li>
+                            <li><a href="blog.html#performance">Performance</a></li>
+                            <li><a href="blog.html#seguranca">Segurança</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Contato</h4>
+                        <ul>
+                            <li>
+                                <i class="fas fa-phone"></i>
+                                <a href="tel:+5512996500827">+55 12 99650-0827</a>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <a href="mailto:contato@davisilva.dev">contato@davisilva.dev</a>
+                            </li>
+                            <li>
+                                <i class="fab fa-whatsapp"></i>
+                                <a href="https://wa.me/5512996500827" target="_blank">WhatsApp</a>
+                            </li>
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>São Paulo, SP - Brasil</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <div class="footer-copyright">
+                        <p>&copy; 2025 Davi Silva. Todos os direitos reservados.</p>
+                    </div>
+                    <div class="footer-legal">
+                        <a href="termos-de-uso.html">Termos de Uso</a>
+                        <a href="politica-privacidade.html">Política de Privacidade</a>
+                        <a href="cookies.html">Política de Cookies</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.body.classList.remove("no-js");
+        document.body.classList.add("js");
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

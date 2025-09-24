@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como Configurar Backup Automático no WordPress | Davi Silva</title>
+    <meta name="description" content="Proteja seus dados com backup automático. Configuração passo a passo, plugins recomendados e estratégias de backup para WordPress.">
+    <meta name="keywords" content="backup WordPress, backup automático, plugins backup, segurança WordPress">
+    <meta name="author" content="Davi Silva">
+    <meta name="robots" content="index, follow">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="canonical" href="https://davisilva.dev/artigo-backup-wordpress-automatico.html">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body class="no-js">
+    <!-- Custom cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Scroll to top button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/5512996500827?text=Olá! Gostaria de solicitar um orçamento para meu site WordPress." target="_blank" class="whatsapp-float" id="whatsappFloat">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-text">Fale comigo</span>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">Davi Silva</a>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="portfolio.html">Portfólio</a>
+                <a href="blog.html" class="active">Blog</a>
+                <a href="contato.html">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Article Header -->
+    <section class="article-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / <a href="blog.html">Blog</a> / <span>Backup WordPress</span>
+            </div>
+            
+            <div class="article-meta">
+                <span class="article-date"><i class="fas fa-calendar"></i> 28 de Dezembro de 2024</span>
+                <span class="article-category"><i class="fas fa-tag"></i> Backup</span>
+                <span class="article-reading-time"><i class="fas fa-clock"></i> 8 min de leitura</span>
+            </div>
+            
+            <h1 class="article-title">Como Configurar Backup Automático no WordPress</h1>
+            
+            <div class="article-excerpt">
+                <p>Proteja seus dados com backup automático. Configuração passo a passo, plugins recomendados e estratégias de backup para manter seu WordPress sempre seguro.</p>
+            </div>
+            
+            <div class="article-featured-image">
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Backup WordPress Automático" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Article Content -->
+    <section class="article-content">
+        <div class="container">
+            <div class="article-wrapper">
+                <div class="article-main">
+                    <div class="article-body">
+                        <p>O backup é sua rede de segurança. Sem ele, você pode perder anos de trabalho em segundos. Neste guia, vou te mostrar como configurar backup automático no WordPress de forma profissional.</p>
+
+                        <h2>1. Por que Backup é Essencial?</h2>
+                        <p>Razões para ter backup automático:</p>
+                        
+                        <ul>
+                            <li>Proteção contra hackers</li>
+                            <li>Recuperação de erros humanos</li>
+                            <li>Falhas de servidor</li>
+                            <li>Atualizações que quebram o site</li>
+                            <li>Malware e vírus</li>
+                        </ul>
+
+                        <h2>2. Tipos de Backup</h2>
+                        <p>Entenda os diferentes tipos:</p>
+
+                        <h3>Backup Completo</h3>
+                        <ul>
+                            <li>Arquivos do WordPress</li>
+                            <li>Banco de dados</li>
+                            <li>Uploads e mídia</li>
+                            <li>Configurações</li>
+                        </ul>
+
+                        <h3>Backup Incremental</h3>
+                        <ul>
+                            <li>Apenas mudanças desde último backup</li>
+                            <li>Mais rápido e eficiente</li>
+                            <li>Menos espaço de armazenamento</li>
+                        </ul>
+
+                        <h2>3. Plugins de Backup Recomendados</h2>
+                        
+                        <h3>UpdraftPlus</h3>
+                        <p>O plugin de backup mais popular:</p>
+                        <ul>
+                            <li>Backup automático programado</li>
+                            <li>Múltiplos destinos (Google Drive, Dropbox, etc.)</li>
+                            <li>Restauração fácil</li>
+                            <li>Versão gratuita robusta</li>
+                        </ul>
+
+                        <h3>Outros Plugins Recomendados</h3>
+                        <ul>
+                            <li><strong>BackWPup</strong> - Gratuito e completo</li>
+                            <li><strong>Duplicator</strong> - Para migrações</li>
+                            <li><strong>BlogVault</strong> - Premium com recursos avançados</li>
+                        </ul>
+
+                        <h2>4. Configuração do UpdraftPlus</h2>
+                        <p>Passo a passo para configurar:</p>
+
+                        <h3>Instalação</h3>
+                        <ol>
+                            <li>Instale o plugin UpdraftPlus</li>
+                            <li>Ative o plugin</li>
+                            <li>Vá para Configurações > UpdraftPlus Backups</li>
+                        </ol>
+
+                        <h3>Configuração de Destino</h3>
+                        <ol>
+                            <li>Escolha um destino (Google Drive recomendado)</li>
+                            <li>Configure autenticação</li>
+                            <li>Teste a conexão</li>
+                        </ol>
+
+                        <h3>Agendamento</h3>
+                        <ul>
+                            <li>Backup de arquivos: Diário</li>
+                            <li>Backup de banco: Diário</li>
+                            <li>Retenção: 30 dias</li>
+                        </ul>
+
+                        <h2>5. Configurações Avançadas</h2>
+                        
+                        <h3>Exclusões</h3>
+                        <p>Exclua arquivos desnecessários:</p>
+                        <ul>
+                            <li>Cache files</li>
+                            <li>Logs temporários</li>
+                            <li>Arquivos de backup antigos</li>
+                        </ul>
+
+                        <h3>Criptografia</h3>
+                        <p>Proteja seus backups:</p>
+                        <ul>
+                            <li>Ative criptografia</li>
+                            <li>Use senha forte</li>
+                            <li>Armazene senha em local seguro</li>
+                        </ul>
+
+                        <h2>6. Backup Manual</h2>
+                        <p>Como fazer backup manual:</p>
+
+                        <h3>Via cPanel</h3>
+                        <ol>
+                            <li>Acesse o cPanel</li>
+                            <li>Vá para Backup Wizard</li>
+                            <li>Selecione "Backup"</li>
+                            <li>Escolha "Full Backup"</li>
+                        </ol>
+
+                        <h3>Via FTP</h3>
+                        <ol>
+                            <li>Conecte via FTP</li>
+                            <li>Baixe pasta public_html</li>
+                            <li>Exporte banco de dados via phpMyAdmin</li>
+                        </ol>
+
+                        <h2>7. Teste de Restauração</h2>
+                        <p>Teste regularmente seus backups:</p>
+
+                        <ul>
+                            <li>Teste mensalmente</li>
+                            <li>Use ambiente de desenvolvimento</li>
+                            <li>Verifique integridade dos dados</li>
+                            <li>Teste tempo de restauração</li>
+                        </ul>
+
+                        <h2>8. Estratégia de Backup</h2>
+                        <p>Implemente a regra 3-2-1:</p>
+
+                        <ul>
+                            <li><strong>3</strong> cópias dos dados</li>
+                            <li><strong>2</strong> tipos de mídia diferentes</li>
+                            <li><strong>1</strong> cópia em local externo</li>
+                        </ul>
+
+                        <h2>9. Monitoramento</h2>
+                        <p>Monitore seus backups:</p>
+
+                        <ul>
+                            <li>Notificações por e-mail</li>
+                            <li>Logs de backup</li>
+                            <li>Verificação de integridade</li>
+                            <li>Alertas de falha</li>
+                        </ul>
+
+                        <h2>10. Backup de Emergência</h2>
+                        <p>Tenha um plano B:</p>
+
+                        <ul>
+                            <li>Backup em múltiplos locais</li>
+                            <li>Documentação do processo</li>
+                            <li>Contatos de emergência</li>
+                            <li>Plano de recuperação</li>
+                        </ul>
+
+                        <h2>Conclusão</h2>
+                        <p>O backup automático é essencial para qualquer site WordPress. Com a configuração adequada, você pode dormir tranquilo sabendo que seus dados estão protegidos.</p>
+
+                        <p>Lembre-se: um backup que não foi testado não é um backup. Teste regularmente e mantenha múltiplas cópias em locais diferentes.</p>
+
+                        <div class="article-cta">
+                            <h3>Precisa de Ajuda com Backup WordPress?</h3>
+                            <p>Posso ajudar você a configurar um sistema de backup robusto e confiável para seu WordPress. Entre em contato e vamos conversar sobre seu projeto.</p>
+                            <a href="contato.html" class="btn-main">Solicitar Orçamento</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="article-sidebar">
+                    <div class="sidebar-widget">
+                        <h3>Sobre o Autor</h3>
+                        <div class="author-info">
+                            <img src="davi.png" alt="Davi Silva - Desenvolvedor WordPress" loading="lazy">
+                            <div class="author-details">
+                                <h4>Davi Silva</h4>
+                                <p>Especialista em segurança e backup WordPress. Já configurou sistemas de backup para mais de 100 sites.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer Brand -->
+                <div class="footer-brand">
+                    <h3>Davi Silva</h3>
+                    <p>Desenvolvedor WordPress especializado em sites que convertem visitantes em clientes.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/dv_sds" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Footer Links -->
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navegação</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="servicos.html">Serviços</a></li>
+                            <li><a href="portfolio.html">Portfólio</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                            <li><a href="contato.html">Contato</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Serviços</h4>
+                        <ul>
+                            <li><a href="servicos.html#site-institucional">Sites Institucionais</a></li>
+                            <li><a href="servicos.html#loja-virtual">Lojas Virtuais</a></li>
+                            <li><a href="servicos.html#blog">Blogs WordPress</a></li>
+                            <li><a href="servicos.html#manutencao">Manutenção & SEO</a></li>
+                            <li><a href="servicos.html#consultoria">Consultoria</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Recursos</h4>
+                        <ul>
+                            <li><a href="blog.html">Blog WordPress</a></li>
+                            <li><a href="blog.html#tutoriais">Tutoriais</a></li>
+                            <li><a href="blog.html#dicas">Dicas SEO</a></li>
+                            <li><a href="blog.html#performance">Performance</a></li>
+                            <li><a href="blog.html#seguranca">Segurança</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Contato</h4>
+                        <ul>
+                            <li>
+                                <i class="fas fa-phone"></i>
+                                <a href="tel:+5512996500827">+55 12 99650-0827</a>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <a href="mailto:contato@davisilva.dev">contato@davisilva.dev</a>
+                            </li>
+                            <li>
+                                <i class="fab fa-whatsapp"></i>
+                                <a href="https://wa.me/5512996500827" target="_blank">WhatsApp</a>
+                            </li>
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>São Paulo, SP - Brasil</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <div class="footer-copyright">
+                        <p>&copy; 2025 Davi Silva. Todos os direitos reservados.</p>
+                    </div>
+                    <div class="footer-legal">
+                        <a href="termos-de-uso.html">Termos de Uso</a>
+                        <a href="politica-privacidade.html">Política de Privacidade</a>
+                        <a href="cookies.html">Política de Cookies</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.body.classList.remove("no-js");
+        document.body.classList.add("js");
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

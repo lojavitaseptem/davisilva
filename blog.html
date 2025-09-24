@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog WordPress | Davi Silva - Dicas e Tutoriais</title>
+    <meta name="description" content="Blog sobre desenvolvimento WordPress, dicas de SEO, otimização de sites e estratégias de conversão. Aprenda com um especialista em WordPress.">
+    <meta name="keywords" content="blog wordpress, dicas wordpress, tutorial wordpress, SEO wordpress, otimização wordpress">
+    <meta name="author" content="Davi Silva">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://davisilva.dev/blog.html">
+    <meta property="og:title" content="Blog WordPress | Davi Silva">
+    <meta property="og:description" content="Blog sobre desenvolvimento WordPress, dicas de SEO e estratégias de conversão.">
+    <meta property="og:image" content="https://davisilva.dev/favicon.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://davisilva.dev/blog.html">
+    <meta property="twitter:title" content="Blog WordPress | Davi Silva">
+    <meta property="twitter:description" content="Blog sobre desenvolvimento WordPress, dicas de SEO e estratégias de conversão.">
+    <meta property="twitter:image" content="https://davisilva.dev/favicon.png">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="canonical" href="https://davisilva.dev/blog.html">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body class="no-js">
+    <!-- Custom cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Scroll to top button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/5512996500827?text=Olá! Gostaria de solicitar um orçamento para meu site WordPress." target="_blank" class="whatsapp-float" id="whatsappFloat">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-text">Fale comigo</span>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">Davi Silva</a>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="portfolio.html">Portfólio</a>
+                <a href="blog.html" class="active">Blog</a>
+                <a href="contato.html">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero blog-hero">
+        <div class="container">
+            <h1 class="main-title">Blog WordPress</h1>
+            <h2 class="sub-title">Dicas, Tutoriais e Estratégias</h2>
+            <p class="hero-description">Aprenda com um especialista em WordPress. Dicas práticas, tutoriais passo a passo e estratégias comprovadas para criar sites que vendem.</p>
+        </div>
+    </section>
+
+    <!-- Blog Content -->
+    <section class="blog-content">
+        <div class="container">
+            <div class="blog-grid">
+                <!-- Article 1 -->
+                <article class="blog-card featured">
+                    <div class="blog-badge">Destaque</div>
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Como Criar um Site WordPress que Converte" loading="lazy">
+                    </div>
+                    <div class="blog-content-card">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="fas fa-calendar"></i> 15 Jan 2025</span>
+                            <span class="blog-category"><i class="fas fa-tag"></i> Conversão</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="artigo-como-criar-site-wordpress-converte.html">Como Criar um Site WordPress que Converte Visitantes em Clientes</a>
+                        </h3>
+                        <p class="blog-excerpt">Descubra os 7 passos essenciais para criar um site WordPress focado em conversão. Desde o design até a otimização, aprenda as estratégias que realmente funcionam.</p>
+                        <div class="blog-footer">
+                            <a href="artigo-como-criar-site-wordpress-converte.html" class="read-more">Ler Mais <i class="fas fa-arrow-right"></i></a>
+                            <div class="blog-stats">
+                                <span><i class="fas fa-eye"></i> 1.2k</span>
+                                <span><i class="fas fa-comment"></i> 15</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="SEO WordPress Completo" loading="lazy">
+                    </div>
+                    <div class="blog-content-card">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="fas fa-calendar"></i> 12 Jan 2025</span>
+                            <span class="blog-category"><i class="fas fa-tag"></i> SEO</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="artigo-seo-wordpress-completo.html">SEO WordPress Completo: Guia Definitivo para 2025</a>
+                        </h3>
+                        <p class="blog-excerpt">O guia mais completo sobre SEO para WordPress. Aprenda técnicas avançadas, plugins essenciais e estratégias para dominar o Google.</p>
+                        <div class="blog-footer">
+                            <a href="artigo-seo-wordpress-completo.html" class="read-more">Ler Mais <i class="fas fa-arrow-right"></i></a>
+                            <div class="blog-stats">
+                                <span><i class="fas fa-eye"></i> 980</span>
+                                <span><i class="fas fa-comment"></i> 12</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Loja Virtual WordPress" loading="lazy">
+                    </div>
+                    <div class="blog-content-card">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="fas fa-calendar"></i> 10 Jan 2025</span>
+                            <span class="blog-category"><i class="fas fa-tag"></i> E-commerce</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="artigo-loja-virtual-wordpress-wpcommerce.html">Como Criar uma Loja Virtual WordPress com WooCommerce</a>
+                        </h3>
+                        <p class="blog-excerpt">Passo a passo completo para criar uma loja virtual profissional com WordPress e WooCommerce. Configuração, pagamentos e otimização.</p>
+                        <div class="blog-footer">
+                            <a href="artigo-loja-virtual-wordpress-wpcommerce.html" class="read-more">Ler Mais <i class="fas fa-arrow-right"></i></a>
+                            <div class="blog-stats">
+                                <span><i class="fas fa-eye"></i> 1.5k</span>
+                                <span><i class="fas fa-comment"></i> 8</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Performance WordPress" loading="lazy">
+                    </div>
+                    <div class="blog-content-card">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="fas fa-calendar"></i> 8 Jan 2025</span>
+                            <span class="blog-category"><i class="fas fa-tag"></i> Performance</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="artigo-otimizar-performance-wordpress.html">10 Dicas para Otimizar a Performance do seu WordPress</a>
+                        </h3>
+                        <p class="blog-excerpt">Acelere seu site WordPress com essas técnicas comprovadas. Cache, CDN, otimização de imagens e muito mais.</p>
+                        <div class="blog-footer">
+                            <a href="artigo-otimizar-performance-wordpress.html" class="read-more">Ler Mais <i class="fas fa-arrow-right"></i></a>
+                            <div class="blog-stats">
+                                <span><i class="fas fa-eye"></i> 750</span>
+                                <span><i class="fas fa-comment"></i> 6</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 5 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Segurança WordPress" loading="lazy">
+                    </div>
+                    <div class="blog-content-card">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="fas fa-calendar"></i> 5 Jan 2025</span>
+                            <span class="blog-category"><i class="fas fa-tag"></i> Segurança</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="artigo-seguranca-wordpress-2025.html">Segurança WordPress 2025: Como Proteger seu Site</a>
+                        </h3>
+                        <p class="blog-excerpt">Proteja seu site WordPress contra hackers e malware. Configurações essenciais, plugins de segurança e boas práticas.</p>
+                        <div class="blog-footer">
+                            <a href="artigo-seguranca-wordpress-2025.html" class="read-more">Ler Mais <i class="fas fa-arrow-right"></i></a>
+                            <div class="blog-stats">
+                                <span><i class="fas fa-eye"></i> 890</span>
+                                <span><i class="fas fa-comment"></i> 11</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 6 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Plugins WordPress Essenciais" loading="lazy">
+                    </div>
+                    <div class="blog-content-card">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="fas fa-calendar"></i> 3 Jan 2025</span>
+                            <span class="blog-category"><i class="fas fa-tag"></i> Plugins</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="artigo-plugins-wordpress-essenciais-2025.html">15 Plugins WordPress Essenciais para 2025</a>
+                        </h3>
+                        <p class="blog-excerpt">Lista dos plugins mais importantes para qualquer site WordPress. SEO, performance, segurança e funcionalidades essenciais.</p>
+                        <div class="blog-footer">
+                            <a href="artigo-plugins-wordpress-essenciais-2025.html" class="read-more">Ler Mais <i class="fas fa-arrow-right"></i></a>
+                            <div class="blog-stats">
+                                <span><i class="fas fa-eye"></i> 1.1k</span>
+                                <span><i class="fas fa-comment"></i> 9</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 7 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Design Responsivo WordPress" loading="lazy">
+                    </div>
+                    <div class="blog-content-card">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="fas fa-calendar"></i> 1 Jan 2025</span>
+                            <span class="blog-category"><i class="fas fa-tag"></i> Design</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="artigo-design-responsivo-wordpress.html">Design Responsivo WordPress: Guia Completo</a>
+                        </h3>
+                        <p class="blog-excerpt">Aprenda a criar sites WordPress que funcionam perfeitamente em todos os dispositivos. Mobile-first e técnicas avançadas.</p>
+                        <div class="blog-footer">
+                            <a href="artigo-design-responsivo-wordpress.html" class="read-more">Ler Mais <i class="fas fa-arrow-right"></i></a>
+                            <div class="blog-stats">
+                                <span><i class="fas fa-eye"></i> 650</span>
+                                <span><i class="fas fa-comment"></i> 7</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 8 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Backup WordPress" loading="lazy">
+                    </div>
+                    <div class="blog-content-card">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="fas fa-calendar"></i> 28 Dez 2024</span>
+                            <span class="blog-category"><i class="fas fa-tag"></i> Backup</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="artigo-backup-wordpress-automatico.html">Como Configurar Backup Automático no WordPress</a>
+                        </h3>
+                        <p class="blog-excerpt">Proteja seus dados com backup automático. Configuração passo a passo, plugins recomendados e estratégias de backup.</p>
+                        <div class="blog-footer">
+                            <a href="artigo-backup-wordpress-automatico.html" class="read-more">Ler Mais <i class="fas fa-arrow-right"></i></a>
+                            <div class="blog-stats">
+                                <span><i class="fas fa-eye"></i> 720</span>
+                                <span><i class="fas fa-comment"></i> 5</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 9 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Analytics WordPress" loading="lazy">
+                    </div>
+                    <div class="blog-content-card">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="fas fa-calendar"></i> 25 Dez 2024</span>
+                            <span class="blog-category"><i class="fas fa-tag"></i> Analytics</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="artigo-google-analytics-wordpress.html">Google Analytics no WordPress: Configuração Completa</a>
+                        </h3>
+                        <p class="blog-excerpt">Configure o Google Analytics corretamente no WordPress. Eventos personalizados, e-commerce tracking e relatórios avançados.</p>
+                        <div class="blog-footer">
+                            <a href="artigo-google-analytics-wordpress.html" class="read-more">Ler Mais <i class="fas fa-arrow-right"></i></a>
+                            <div class="blog-stats">
+                                <span><i class="fas fa-eye"></i> 580</span>
+                                <span><i class="fas fa-comment"></i> 4</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 10 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Monetização WordPress" loading="lazy">
+                    </div>
+                    <div class="blog-content-card">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="fas fa-calendar"></i> 22 Dez 2024</span>
+                            <span class="blog-category"><i class="fas fa-tag"></i> Monetização</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="artigo-monetizar-blog-wordpress.html">Como Monetizar seu Blog WordPress em 2025</a>
+                        </h3>
+                        <p class="blog-excerpt">Estratégias comprovadas para monetizar seu blog WordPress. Afiliados, produtos digitais, cursos e muito mais.</p>
+                        <div class="blog-footer">
+                            <a href="artigo-monetizar-blog-wordpress.html" class="read-more">Ler Mais <i class="fas fa-arrow-right"></i></a>
+                            <div class="blog-stats">
+                                <span><i class="fas fa-eye"></i> 1.3k</span>
+                                <span><i class="fas fa-comment"></i> 18</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Newsletter Signup -->
+            <div class="newsletter-section">
+                <div class="newsletter-content">
+                    <div class="author-info-newsletter">
+                        <div class="author-image-newsletter">
+                            <img src="davi.png" alt="Davi Silva - Desenvolvedor WordPress" loading="lazy">
+                        </div>
+                        <div class="author-details-newsletter">
+                            <h3>Sobre o Autor</h3>
+                            <h4>Davi Silva</h4>
+                            <p>Desenvolvedor WordPress especializado em sites que convertem. Com mais de 5 anos de experiência, transformo ideias em projetos digitais de sucesso.</p>
+                            <div class="author-stats-newsletter">
+                                <span class="author-stat">
+                                    <strong>50+</strong> Projetos
+                                </span>
+                                <span class="author-stat">
+                                    <strong>5+</strong> Anos
+                                </span>
+                                <span class="author-stat">
+                                    <strong>100%</strong> Satisfação
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="newsletter-form-section">
+                        <h3>Receba Nossas Dicas por E-mail</h3>
+                        <p>Inscreva-se na nossa newsletter e receba dicas exclusivas sobre WordPress, SEO e conversão diretamente no seu e-mail.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Seu melhor e-mail" required>
+                            <button type="submit">Inscrever-se</button>
+                        </form>
+                        <small>Prometemos não enviar spam. Cancele quando quiser.</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Davi Silva. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Remove no-js class and add js class when JS is loaded
+        document.body.classList.remove("no-js");
+        document.body.classList.add("js");
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
